@@ -561,14 +561,27 @@ export function CinCheckerWorkspace() {
       </main>
 
       <footer className="border-t border-slate-200/80 bg-white/70">
-        <div className="mx-auto flex max-w-5xl flex-col items-center justify-between gap-2 px-4 py-5 text-xs text-slate-500 sm:flex-row sm:px-6 lg:px-8">
-          <div className="inline-flex items-center gap-1.5">
-            <Lock className="h-3.5 w-3.5 text-slate-400" />
+        <div className="mx-auto max-w-5xl px-4 py-5 text-xs text-slate-500 sm:px-6 lg:px-8">
+          <div className="flex flex-col items-center justify-between gap-2 text-center sm:flex-row sm:text-left">
+            <div className="inline-flex items-center gap-1.5">
+              <Lock className="h-3.5 w-3.5 shrink-0 text-slate-400" />
+              <span>
+                API credentials stay strictly server-side. Zero paid calls enabled.
+              </span>
+            </div>
+            <span>FileSure CIN Checker · Official Sandbox Test Integration</span>
+          </div>
+          <div className="mt-3 flex flex-col items-center justify-center gap-1 border-t border-slate-100 pt-3 text-[11px] text-slate-400 sm:flex-row sm:justify-between">
             <span>
-              API credentials stay strictly server-side. Zero paid calls enabled.
+              Built by{" "}
+              <span className="font-medium text-slate-600">
+                Shubhankar Kumar
+              </span>
+            </span>
+            <span className="font-medium text-slate-500">
+              The FileSure Project
             </span>
           </div>
-          <span>FileSure CIN Checker · Official Sandbox Test Integration</span>
         </div>
       </footer>
     </div>
