@@ -3,9 +3,10 @@
 - **Platform:** Google Antigravity (child browser QA subagent session)
 - **Subagent Conversation ID:** `d66361b8-b827-4515-8ad5-a05111105edb`
 - **Parent Conversation ID:** `b3b93c0e-8dd7-406d-9eea-93ddc62414f3`
-- **Source log:** `transcript_full.jsonl` (verbatim export; intermediate DOM steps omitted)
-- **Public share link:** Not supported by Google Antigravity (local session only)
+- **Source log:** `transcript_full.jsonl` (short child-agent export; intermediate browser/DOM tool steps omitted)
+- **Public share link:** Not supported by Google Antigravity (local session only — platform limitation, not a project defect)
 - **Role:** Automated browser verification after UI/UX polish across 1440px, 1280px, 768px, 390px, and 375px viewports, including copy feedback, filters, pagination, invalid IDs, and SANDBOX_ONLY handling.
+- **Provenance note:** The `<SYSTEM_MESSAGE>` block below is a captured parent-agent task instruction sent programmatically from conversation `b3b93c0e-8dd7-406d-9eea-93ddc62414f3` to this browser QA subagent — it was not personally typed by the user and is not a software defect, failed test, or security issue. The detailed findings returned to the parent session are documented in [`04-browser-qa-results-from-parent-session.md`](./04-browser-qa-results-from-parent-session.md).
 
 ---
 

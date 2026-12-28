@@ -1,59 +1,65 @@
 # AI Conversation Evidence — FileSure CIN Checker
 
-This folder (`ai-chats/`) contains **genuine, verbatim Markdown exports** of the Google Antigravity development sessions used to build **FileSure CIN Checker**, plus a manual checklist for any separate **ChatGPT** conversations that must be exported from your browser.
+This folder (`ai-chats/`) contains the project's **Antigravity conversation evidence** and a **supplementary QA report** prepared for GitHub review, plus guidance for handling separate external **ChatGPT** conversations.
 
 ---
 
-## 1. Exported Antigravity Conversations (Verbatim)
+## 1. File Classification & Contents
 
-| # | File | Platform / Session | Conversation ID | Exported Entries | Coverage |
-|---|---|---|---|---|---|
-| 1 | [`01-filesure-cin-checker-full-development-session.md`](./01-filesure-cin-checker-full-development-session.md) | Google Antigravity (Main Development Session) | `b3b93c0e-8dd7-406d-9eea-93ddc62414f3` | 34 messages (15 user prompts, 19 assistant responses) | Full lifecycle: official `llms-full.txt` API study, architecture & folder plan, Phase 1 scaffolding & security setup, `.env.local` verification, Phase 2 backend & FileSure API integration, live sandbox debugging & 14/14 testing, Phase 3 smart search & validation UI, complete Company & LLP dashboard (Overview, Directors, Charges, Filings, Freshness), UI/UX polish pass, README/GitHub/Vercel prep, and footer creator attribution |
-| 2 | [`02-initial-browser-qa-subagent.md`](./02-initial-browser-qa-subagent.md) | Google Antigravity (Browser QA Subagent) | `6cb29cea-961d-4126-927f-96cc4ed14023` | 2 entries (task prompt + QA report) | Initial automated browser QA across desktop (`1440×900`) and mobile (`390×844`) for landing page, `oyo` multi-candidate search, Cars24 dashboard tabs, Deloitte LLP dashboard, and network/console health |
-| 3 | [`03-post-polish-visual-qa-subagent.md`](./03-post-polish-visual-qa-subagent.md) | Google Antigravity (Browser QA Subagent) | `d66361b8-b827-4515-8ad5-a05111105edb` | 2 entries (task prompt + QA report) | Post-polish regression & responsive QA across `1440px`, `1280px`, `768px`, `390px`, and `375px` viewports, copy feedback, charge filters, filings pagination, invalid IDs, and `SANDBOX_ONLY` handling |
-
-> **Export fidelity:** All three files were exported verbatim from Antigravity's local `transcript_full.jsonl` logs. Only internal tool-call payloads, raw system wrappers, and private model reasoning blocks were omitted for readability. No messages were fabricated or reconstructed.
-
-> **Excluded sessions:** 12 other unrelated personal Antigravity conversations on this machine were intentionally **not** read or exported.
+| File | Classification | Scope & Contents |
+|---|---|---|
+| [`01-filesure-cin-checker-full-development-session.md`](./01-filesure-cin-checker-full-development-session.md) | Original Antigravity development conversation export | **Full user/assistant dialogue** (`34` messages: `15` user prompts, `19` assistant responses) from conversation `b3b93c0e-8dd7-406d-9eea-93ddc62414f3`. Covers official `llms-full.txt` study, architecture plan, Phase 1 scaffolding & security, `.env.local` verification (including initial empty/format catches), Phase 2 backend & FileSure API integration (including initial `401` masked-key catch and `14/14` live retest), Phase 3 search UI, complete Company & LLP dashboard, UI/UX polish pass, README/GitHub/Vercel prep, and footer creator attribution. |
+| [`02-initial-browser-qa-subagent.md`](./02-initial-browser-qa-subagent.md) | Original Antigravity initial browser QA subagent export | **Short subagent record** (`2` entries) from child session `6cb29cea-961d-4126-927f-96cc4ed14023`. Contains the programmatic `<SYSTEM_MESSAGE>` task instruction sent by the parent agent and the subagent's completion acknowledgment. |
+| [`03-post-polish-visual-qa-subagent.md`](./03-post-polish-visual-qa-subagent.md) | Original Antigravity post-polish QA subagent export | **Short subagent record** (`2` entries) from child session `d66361b8-b827-4515-8ad5-a05111105edb`. Contains the programmatic `<SYSTEM_MESSAGE>` regression-test instruction sent by the parent agent and the subagent's completion acknowledgment. |
+| [`04-browser-qa-results-from-parent-session.md`](./04-browser-qa-results-from-parent-session.md) | **Supplementary QA report extracted from the parent conversation** | **Not an original conversation export.** Extracted from the parent session's `transcript_full.jsonl` records (`#292`, `#293`, `#302`) to document the actual functional results, all `5` tested responsive viewports (`1440×900`, `1280×720`, `768×1024`, `390×844`, `375×812`), build/security scan results, and all `9` historical Windows screenshot paths. |
 
 ---
 
-## 2. Shareable Public Links Status
+## 2. Export Fidelity & Provenance Notes
 
-**Google Antigravity does not generate public shareable HTTPS links** for local desktop conversations. Conversation IDs such as `b3b93c0e-8dd7-406d-9eea-93ddc62414f3` work only locally on the creator's machine — external reviewers cannot open them as web URLs.
-
-- **No fake or placeholder URLs have been created.**
-- Reviewers can read the **complete verbatim transcripts** directly inside this `ai-chats/` folder on GitHub.
-- If the assignment form requires live **shareable HTTPS links** (`one per line, up to 10`), use the genuine share links from your **web-based AI conversations** (for example, ChatGPT) listed in Section 3 below.
-
----
-
-## 3. Separate ChatGPT Conversations (Manual Action Required)
-
-Google Antigravity cannot access your ChatGPT account or history. If you used **ChatGPT** for any part of this assignment, create genuine share links and Markdown exports manually for the relevant threads:
-
-- [ ] Assignment understanding, planning, or brainstorming prompts
-- [ ] API documentation review or architecture comparisons
-- [ ] Debugging questions asked outside Antigravity
-- [ ] UI/UX review, copywriting, or design feedback threads
-- [ ] GitHub / Vercel deployment troubleshooting threads
-
-### How to Export Each ChatGPT Conversation Manually
-1. Open the conversation at [chatgpt.com](https://chatgpt.com).
-2. **Generate a genuine share link:** Click **Share** (top-right) → **Create link** → **Copy link**, and paste each real URL (one per line, max 10) into your assignment submission.
-3. **Save a Markdown (`.md`) export:**
-   - Option A: Open **Settings → Data controls → Export data** to download your official ChatGPT history (`conversations.json`), then convert only the FileSure-related threads to `.md`.
-   - Option B: Copy the full conversation (or use a trusted Markdown exporter) into a `.md` file inside this `ai-chats/` folder (for example, `04-chatgpt-planning.md`), review it to make sure **no API keys or personal details** appear, and update this `INDEX.md`.
-
-### Paste Your Genuine Share Links Here (One per Line, Max 10)
-```text
-(Add genuine ChatGPT / web AI share URLs here before submitting — do not leave this placeholder line.)
-```
+- **Dialogue preservation:** Historical user prompts, assistant responses, early debugging issues, and intermediate failures inside `01`, `02`, and `03` were preserved without rewriting or deleting legitimate history.
+- **Omissions (not verbatim wire dumps):** Readable exports omit internal tool-call payloads, intermediate browser/DOM inspection steps, raw metadata tags, and private model reasoning blocks.
+- **Subagent `<SYSTEM_MESSAGE>` wrappers:** Files `02` and `03` contain `<SYSTEM_MESSAGE>` blocks because they are captured task instructions sent programmatically by the parent Antigravity agent to its browser QA subagents — they are **not** messages personally typed by the user, and **not** software defects or failed tests.
+- **Supplementary report distinction:** `04-browser-qa-results-from-parent-session.md` is a structured summary extracted from the parent session and must not be treated as an original subagent conversation transcript.
+- **Screenshot paths:** All `9` screenshot paths documented in `04` are original local Windows paths captured during testing. The `.png` image files are **not bundled** inside `ai-chats/` unless copied separately by the user.
+- **Excluded personal sessions:** `12` other unrelated personal Antigravity conversations on this machine were intentionally **not** read or exported.
 
 ---
 
-## 4. Security & Privacy Verification
+## 3. Shareable Public Links Status
 
-- Scanned all exported files in `ai-chats/` against the configured local `.env.local` key value and `fsk_test_` / `fsk_live_` secret patterns.
-- **Result:** `0` real API keys, tokens, passwords, or `.env.local` contents are included.
-- Existing project code, API integration, and environment configuration were **not** modified.
+**Mandatory share-link requirement status: NOT fulfilled by Antigravity alone.**
+
+According to the available session metadata, **Google Antigravity does not generate public shareable HTTPS links** for these local desktop sessions. Conversation IDs (`b3b93c0e-…`, `6cb29cea-…`, `d66361b8-…`) resolve only on the creator's local machine and cannot be opened by external reviewers.
+
+- This is a **platform limitation**, not a project defect.
+- **No fake or reconstructed URLs have been created.**
+
+---
+
+## 4. Separate ChatGPT Conversation Evidence (Manual User Decision)
+
+Antigravity cannot access external ChatGPT history, and no ChatGPT transcripts or links are included here.
+
+- If you have separate **FileSure-related ChatGPT conversations**, decide whether they are safe to share publicly before creating any share link.
+- **Privacy rule:** If a ChatGPT conversation contains unrelated personal material or sensitive information, do **not** publish its full share link. Instead, keep it private and check with the assignment reviewer whether a privacy-safe original conversation or an accepted excerpt can be submitted.
+- Never paste API keys, `.env.local` values, or personal credentials into public share links or Markdown exports.
+
+---
+
+## 5. Documented Expected Limitations (Not Defects)
+
+- No FCIN record exists in FileSure's available `52`-entity sandbox (`50` CINs + `2` LLPINs), so valid-format FCINs return `403 SANDBOX_ONLY`.
+- The Freshness tab explicitly identifies sandbox preview counters as **synthetic**.
+- The upstream Cars24 address contains `Tower ? B`; the application preserves the upstream value verbatim.
+- The mobile dashboard tab bar shows a subtle default scrollbar because tabs scroll horizontally.
+- Antigravity does not provide public conversation share links for these recorded sessions.
+- Historical screenshot paths documented in `04` point outside the repository.
+- Subagent exports (`02` and `03`) are short task/ack records; detailed QA results appear in the parent transcript and `04`.
+
+---
+
+## 6. Security & Privacy Verification
+
+- Every Markdown file in `ai-chats/` is audited against the configured local `.env.local` API key value, `fsk_test_` / `fsk_live_` secret patterns, CSRF tokens, passwords, and unrelated personal conversations.
+- Documentation mentions of the key prefix `fsk_test_` or the filename `.env.local` are intentional non-secret references; **zero actual key values, tokens, or `.env.local` contents are included**.

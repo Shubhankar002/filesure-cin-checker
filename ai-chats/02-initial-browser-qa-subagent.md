@@ -3,9 +3,10 @@
 - **Platform:** Google Antigravity (child browser QA subagent session)
 - **Subagent Conversation ID:** `6cb29cea-961d-4126-927f-96cc4ed14023`
 - **Parent Conversation ID:** `b3b93c0e-8dd7-406d-9eea-93ddc62414f3`
-- **Source log:** `transcript_full.jsonl` (verbatim export; intermediate DOM steps omitted)
-- **Public share link:** Not supported by Google Antigravity (local session only)
+- **Source log:** `transcript_full.jsonl` (short child-agent export; intermediate browser/DOM tool steps omitted)
+- **Public share link:** Not supported by Google Antigravity (local session only — platform limitation, not a project defect)
 - **Role:** Automated browser verification of the completed dashboard (landing page, multi-candidate search, Overview, Directors, Charges, Filings, Freshness, LLP dashboard, and mobile layout).
+- **Provenance note:** The `<SYSTEM_MESSAGE>` block below is a captured parent-agent task instruction sent programmatically from conversation `b3b93c0e-8dd7-406d-9eea-93ddc62414f3` to this browser QA subagent — it was not personally typed by the user and is not a software defect, failed test, or security issue. The detailed findings returned to the parent session are summarized in [`04-browser-qa-results-from-parent-session.md`](./04-browser-qa-results-from-parent-session.md).
 
 ---
 

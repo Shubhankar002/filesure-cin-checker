@@ -2,7 +2,7 @@
 
 - **Platform:** Google Antigravity (local desktop session)
 - **Conversation ID:** `b3b93c0e-8dd7-406d-9eea-93ddc62414f3`
-- **Source log:** `transcript_full.jsonl` (verbatim export; tool-call internals & private thinking omitted)
+- **Source log:** `transcript_full.jsonl` (readable dialogue export preserving original user prompts and assistant responses; tool-call internals, raw system wrappers, and private model thinking omitted — not a raw wire dump)
 - **Public share link:** Not supported by Google Antigravity (local session only — no fabricated URL provided)
 - **Messages exported:** 34 (15 user prompts, 19 assistant responses)
 - **Note:** Covers API documentation study, architecture plan, Phase 1 scaffolding & security, .env.local verification, Phase 2 backend & FileSure API integration, live sandbox testing & debugging, Phase 3 search & validation UI, complete Company & LLP dashboard, UI/UX polish pass, README/GitHub/Vercel prep, and footer creator attribution.
